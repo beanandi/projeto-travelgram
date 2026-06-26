@@ -1,0 +1,39 @@
+header{
+  padding-block: 32px; /*block significa que aplica na parte sup e inferior*/
+}
+
+header .container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font: var(--text-md);
+}
+
+#profile{
+  display: flex;
+  gap: 32px;
+}
+
+#profile > div{
+  max-width: 384px;
+}
+
+#profile h1{
+  font: var(--text-lg);
+  color: var(--text-color-primary);
+  margin-bottom: 8px;
+}
+
+#info{
+  list-style: none;
+  display: flex; /*p ficar um do lado do outro*/
+  flex-direction: column; /*p ficar um em cima do outro*/
+  gap: 16px;
+  width: 280px;
+}
+
+#info li{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
